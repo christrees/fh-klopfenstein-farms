@@ -10,7 +10,15 @@ Listen to Merging Gold, Bitcoin and Tech Stock assets into Farmland Investment
 </audio>
 
 ## Video Podcast
+
+### Segment 1
 <video controls width="100%" preload="metadata" playsinline>
-  <source src="Anchoring_Your_Wealth.mp4" type="video/mp4">
+  <source src="Anchoring_Your_Wealth-seg1.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+### Segment 2
+<video controls width="100%" preload="metadata" playsinline>
+  <source src="Anchoring_Your_Wealth-seg2.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
